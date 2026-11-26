@@ -44,3 +44,7 @@ Term.Hosts.Add('weather', 'the weather', 'now text', @Mine.Handle);
 **Not in the unit:** which commands a script may use (a host checks that in its handler: `mk-fpc` has capabilities), and the pretty names in the script's language (a unit for Pascal, `DEF FN` lines for BASIC: see `mk-fpc/ext`).
 
 `make test` builds and runs `tests/hostregtest.pas`.  The interpreters find the unit with `-Fu../mkhostreg-fpc/src`.
+
+## License
+
+GPL-3.0-or-later, see [`LICENSE`](LICENSE).  Part of the Mythical Kingdom software.
