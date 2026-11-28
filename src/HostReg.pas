@@ -1,3 +1,4 @@
+{ SPDX-License-Identifier: GPL-3.0-or-later }
 unit HostReg;
 { A registry of host commands for the embedded interpreters mkbasic (HOST$) and mkpascal (HostCall), shared by both.
 

@@ -1,3 +1,4 @@
+{ SPDX-License-Identifier: GPL-3.0-or-later }
 program hostregtest;
 { the registry on its own: providers, prefixes, the default, tables, text, direct answers, errors, help }
 {$mode objfpc}{$H+}
